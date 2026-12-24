@@ -1,0 +1,5 @@
+panel,curve,sheet_cells,cells_reproduced,pixel_columns_compared,median_offset_px,max_abs_offset_px,columns_within_tol,tolerance
+3d,original,5999,5999,388,0.03,7.18,387,4 px (0.073 decade)
+3d,after BLE time sync,5999,5999,390,-0.38,3.95,390,4 px (0.073 decade)
+3d,after postprocessing,5999,5999,563,0.76,10.83,544,4 px (0.073 decade)
+3d,"after postprocessing, dips below 10^-2 cm",5999,5999,44,,,44,green trace in the lowest 11 px (112 of 563 columns have it there)
