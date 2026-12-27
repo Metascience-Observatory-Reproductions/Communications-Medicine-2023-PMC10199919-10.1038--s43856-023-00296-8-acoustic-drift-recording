@@ -2,7 +2,7 @@
 
 **Summary**
 
-- Sheet `Figure3d` of Supplementary Data 1, the source data of Fig. 3d (drift of a stationary device over 10 minutes), has 5,999 rows and three value columns. All 17,997 values equal the output of one short NumPy program seeded with `np.random.seed(10)`.
+- Sheet `Figure3d` of Supplementary Data 1, the source data of Fig. 3d (drift of a stationary device over 10 minutes), has 5,999 rows and three value columns. All 17,997 values equal the output of one short NumPy program seeded with `np.random.seed(10)`: two columns come from its random draws and the third from a fixed formula.
 - 'after postprocessing (cm)' is |jump level + 0.1 × normal draw|, with one draw per row in order. The jump times in 'after BLE time sync (cm)' are where two arrays of uniform draws exceed 0.993 and 0.995. 'original (cm)' is a smooth formula with no scatter (0.2 t + 0.00312 t² up to 96 s, then its tangent line).
 - The paper presents the panel as a measurement: "Figure 3d shows the drift when the wearable device is stationary for 10 min." It does not say the values were simulated.
 - The published Fig. 3d plots these values: 1,321 of 1,341 pixel columns of the three curves lie within 4 px (0.07 decade) of the sheet. The sheet's 'original' column reaches 450.59 cm. The text says the drift "can be as high as 100 cm over 10 min".
