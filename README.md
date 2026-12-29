@@ -280,6 +280,7 @@ cover the rest of the reproduction.
 | `compare.csv` | published, generated (unrounded) and difference for every cell |
 | `checks.py` | checks that need no generator (column shapes, paper statements, Fig. 3a-c titles, transcription) |
 | `make_overlays.py` | draws the sheet on the published Fig. 3d; writes `overlays/figure_3d_overlay.png` and `figure_comparison.csv` |
+| `fetch_sources.py` | downloads the published PDF that the figure scripts read into `sources/` (public PMC Open Access copy, SHA-256 checked); the scripts call it themselves |
 | `figure_comparison.csv` | per-curve agreement between Fig. 3d and the sheet |
 | `overlays/figure_3d_overlay.png` | Fig. 3d as published and with the sheet drawn on it |
 | `screen/` | the other sheets of Supplementary Data 1 (`inputs/`) and the `rngdetect screen` output for them (`results/` with `--deep`, `results_no_deep/`) |
@@ -292,7 +293,7 @@ cover the rest of the reproduction.
 pip install -r requirements.txt
 python replay.py
 python checks.py
-python make_overlays.py   # needs the article PDF in sources/
+python make_overlays.py   # first downloads what it reads into sources/ (fetch_sources.py)
 cd rngdetect_replay_kit && python replay.py
 ```
 
